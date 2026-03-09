@@ -1,0 +1,49 @@
+<html>
+<title>my resume</title>
+<head>
+</head>
+<br>
+<br>
+<br>
+<h1 align ="center">RESUME</h1>
+<h2> Shubhra Dinesh Konge</h2>
+<h2>shubhrakonge7@gmail.com</h2>
+<p align ="right"><img src ="C:\Users\Karishma Konge\OneDrive\Desktop\image.jpg" width="200px" height="200px">
+<hr>
+<br>
+<br>
+<table border="1">
+<tr>
+<th>Sr no.</th>
+<th>School/College</th> 
+<th>Qualification</th>
+<th>Marks Secured</th>
+</tr>
+<tr>
+<td>1</td>
+<td>SFS </td>
+<td>10th</td>
+<td>83.60%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Smt. Junior clg </td>
+<td>12th</td>
+<td>73%</td>
+</tr>
+</table><br>
+<h3>TECHNICAL SKILLS : </h3>
+<ol>
+<li><mark>Learning HTML</mark></li>
+<li>Learned C</li>
+<li>Staring laerning C++</li>
+</ol>
+<h3>PERSONAL DETAILS:</h3>
+<ul>
+<li>Shubhra Dinesh Konge</li>
+<li>shubhrakonge7@gmail.com</li>
+<li>8806079348</li>
+<li>NAGPUR</li>
+</ul>
+</body>
+</html>
